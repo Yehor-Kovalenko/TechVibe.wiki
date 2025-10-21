@@ -1,6 +1,12 @@
 # PlantUML Diagrams
 
-Auto-generated on Thu Oct 16 13:37:06 UTC 2025
+Auto-generated on Tue Oct 21 17:02:00 UTC 2025
+
+## architecture
+![architecture](diagrams/architecture.png)
+
+## sequence
+![sequence](diagrams/sequence.png)
 
 ## test
 ![test](diagrams/test.png)
