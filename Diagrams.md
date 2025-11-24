@@ -1,6 +1,6 @@
 # PlantUML Diagrams
 
-Auto-generated on Mon Nov 24 17:21:19 UTC 2025
+Auto-generated on Mon Nov 24 20:51:48 UTC 2025
 
 ## architecture
 ![architecture](diagrams/architecture.png)
